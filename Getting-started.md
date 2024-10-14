@@ -11,7 +11,7 @@ Check out the [Usage Guide](Usage_Guide) for examples on how to use this extensi
 ### Navigation
 
 - [Getting Started](Getting_Started)
-- [Usage Guide](Usage)
+- [Usage Guide](Usage_Guide)
 - [Contributing](Contributing)
 - [Credits](Credits)
 
