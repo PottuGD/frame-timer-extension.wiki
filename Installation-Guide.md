@@ -1,3 +1,11 @@
 ## Installation
 
 There are currently **no prebuilt packages** as this project is **still work in progress**. However you can still install it as a [temporary addon](https://extensionworkshop.com/documentation/develop/temporary-installation-in-firefox/) in firefox and as an [unpacked extension](https://developer.chrome.com/docs/extensions/get-started/tutorial/hello-world#load-unpacked) in chrome. Alternatively you can package the extension and load it that way (see [#Building](https://github.com/PottuGD/frame-timer-extension#building)).
+
+## Navigation
+
+- [Getting Started](Getting_Started)
+- [Usage Guide](Usage_Guide)
+- [Contributing](Contributing)
+- [Credits](Credits)
+
