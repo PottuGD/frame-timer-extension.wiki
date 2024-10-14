@@ -1,6 +1,6 @@
 # Getting Started
 
-## Installation
+### Installation
 
 Check out the [Installation Guide](Installation_Guide)
 
