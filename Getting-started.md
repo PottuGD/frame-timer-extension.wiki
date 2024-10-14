@@ -1,10 +1,12 @@
 # Getting Started
 
-frame-timer-extension is a browser extension that allows you to quickly and accurately calculate the time between 2 frames in a YouTube video. This tool is made for retiming speedruns. The core function that calculates the times is made by [@slashinfty](https://github.com/slashinfty/yt-frame-timer)
+## Installation
+
+Check out the [Installation Guide](Installation_Guide)
 
 ### Usage
 
-Check out the [Usage Guide](Usage_Guide) for examples on how to use [Project Name].
+Check out the [Usage Guide](Usage_Guide) for examples on how to use this extension.
 
 ### Navigation
 
