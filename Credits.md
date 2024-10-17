@@ -1,6 +1,5 @@
 ### Credits
-Main `compute` function made by [@slashinfty](https://github.com/slashinfty/yt-frame-timer/blob/master/main.js#L1).
-This function was modified to fit this projects needs.
+The original [yt-frame-timer](https://github.com/slashinfty/yt-frame-timer/) made by [@slashinfty](https://github.com/slashinfty/)
 
 ### Navigation
 
