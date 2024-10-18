@@ -6,8 +6,9 @@ There are currently **no prebuilt packages** as this project is **still work in 
 
 ## Navigation
 
-- [Getting Started](Getting_Started)
-- [Usage Guide](Usage_Guide)
+- [Getting Started](Getting-started)
+- [Installation](Installation-guide)
+- [Usage Guide](Usage-guide)
 - [Contributing](Contributing)
 - [Credits](Credits)
 
