@@ -1,6 +1,6 @@
 # Navigation
 
-### [Home](https://github.com/PottuGD/frame-timer-extension/wiki)
+### [Home](/)
 ### [Getting Started](https://github.com/PottuGD/frame-timer-extension/wiki/Getting-started)
 ### [Installation Guide](https://github.com/PottuGD/frame-timer-extension/wiki/Installation-Guide)
 ### [Usage Guide](https://github.com/PottuGD/frame-timer-extension/wiki/Usage-Guide)
