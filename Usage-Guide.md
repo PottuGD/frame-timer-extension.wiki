@@ -12,7 +12,8 @@ After you have [installed](Installation_Guide) the extension, follow these steps
 
 ### Navigation
 
-- [Getting Started](Getting_Started)
-- [Installation](Installation)
+- [Getting Started](Getting-started)
+- [Installation](Installation-guide)
+- [Usage Guide](Usage-guide)
 - [Contributing](Contributing)
 - [Credits](Credits)
