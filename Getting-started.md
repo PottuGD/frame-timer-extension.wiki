@@ -10,8 +10,9 @@ Check out the [Usage Guide](Usage_Guide) for examples on how to use this extensi
 
 ### Navigation
 
-- [Getting Started](Getting_Started)
-- [Usage Guide](Usage_Guide)
+- [Getting Started](Getting-started)
+- [Installation](Installation-guide)
+- [Usage Guide](Usage-guide)
 - [Contributing](Contributing)
 - [Credits](Credits)
 
