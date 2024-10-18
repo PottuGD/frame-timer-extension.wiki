@@ -5,7 +5,7 @@ frame-timer-extension is a browser extension that allows you to quickly and accu
 
 ### Navigation
 
-- [Getting Started](Getting_Started)
+- [Getting Started](Getting-started)
 - [Installation](Installation_Guide)
 - [Usage Guide](Usage_Guide)
 - [Contributing](Contributing)
