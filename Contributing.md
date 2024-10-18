@@ -13,8 +13,9 @@ Please make sure to update any relevant documentation and follow the coding styl
 
 ## Navigation
 
-- [Getting Started](Getting_Started)
-- [Installation](Installation_Guide)
-- [Usage Guide](Usage_Guide)
+- [Getting Started](Getting-started)
+- [Installation](Installation-guide)
+- [Usage Guide](Usage-guide)
+- [Contributing](Contributing)
 - [Credits](Credits)
 
