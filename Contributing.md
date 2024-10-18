@@ -1,4 +1,4 @@
-### Contributing
+## Contributing
 
 1. **Fork the repository**: Click on the `Fork` button at the top right corner of this page.
 2. **Clone your fork**: Use `git clone <your-fork-url>` to download your copy of the repository.
