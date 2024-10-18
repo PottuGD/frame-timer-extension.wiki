@@ -10,6 +10,17 @@ After you have [installed](Installation_Guide) the extension, follow these steps
 
 **Important:** To use the Auto button for automatically detecting the frame rate, you must first right-click on the video and select `Stats for nerds`.
 
+## Troubleshooting
+
+Here is a list of all the currently found problems and how to fix them. If your problem is not here please [open a new issue](/issues).
+
+### frame-timer-extension not working in Chrome
+
+There may be many reasons why the extension might not be working in chrome but here are some steps to help you get it working again.
+
+1. First thing you should do is try to restart Chrome. This might already resolve the issue for you.
+2. Make sure you are on the official [YouTube](https://youtube.com/) website for the `Auto` buttons to work.
+
 ## Navigation
 
 - [Getting Started](Getting-started)
