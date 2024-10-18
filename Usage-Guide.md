@@ -2,7 +2,7 @@
 
 After you have [installed](Installation_Guide) the extension, follow these steps to use it:
 
- * Click on the extension icon in your browser (Usually a jigsaw piece).
+ * Click on the extension icon in your browser (Usually a puzzle piece).
  * Select Frame Timer from the dropdown menu. This will open a popup window.
  * In the popup, you can either:
    -  Manually enter the time values and frame rate, or
