@@ -1,14 +1,14 @@
 # Getting Started
 
-### Installation
+## Installation
 
 Check out the [Installation Guide](Installation_Guide)
 
-### Usage
+## Usage
 
 Check out the [Usage Guide](Usage_Guide) for examples on how to use this extension.
 
-### Navigation
+## Navigation
 
 - [Getting Started](Getting-started)
 - [Installation](Installation-guide)
