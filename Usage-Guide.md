@@ -12,7 +12,7 @@ After you have [installed](Installation_Guide) the extension, follow these steps
 
 ## Troubleshooting
 
-Here is a list of all the currently found problems and how to fix them. If your problem is not here please [open a new issue](/issues).
+Here is a list of all the currently found problems and how to fix them. If your problem is not here please [open a new issue](https://github.com/PottuGD/frame-timer-extension/issues).
 
 ### frame-timer-extension not working in Chrome
 
