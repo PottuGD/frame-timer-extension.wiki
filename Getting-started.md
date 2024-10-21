@@ -2,11 +2,11 @@
 
 ## Installation
 
-Check out the [Installation Guide](Installation_Guide)
+Check out the [Installation Guide](Installation-guide)
 
 ## Usage
 
-Check out the [Usage Guide](Usage_Guide) for examples on how to use this extension.
+Check out the [Usage Guide](Usage-guide) for examples on how to use this extension.
 
 ## Navigation
 
