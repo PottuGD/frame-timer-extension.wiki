@@ -7,6 +7,7 @@ After you have [installed](Installation_Guide) the extension, follow these steps
  * In the popup, you can either:
    -  Manually enter the time values and frame rate, or
    -  Automatically set the values by clicking the `Auto` button.
+   -  By copying the `Debug Info` and pasting it to the start or end time input (Right click the video and select “Copy debug info”)
 
 **Important:** To use the Auto button for automatically detecting the frame rate, or to move frames inside the extension, you must first right-click on the video and select `Stats for nerds`.
 
