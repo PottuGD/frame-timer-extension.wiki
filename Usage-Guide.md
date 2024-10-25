@@ -19,7 +19,7 @@ Here is a list of all the currently found problems and how to fix them. If your 
 
 There may be many reasons why the extension might not be working in chrome but here are some steps to help you get it working again.
 
-1. First thing you should do is try to restart Chrome. This might already resolve the issue for you.
+1. First thing you should do is try to restart Chrome. When you reload this extension manually in Chrome it breaks something and causes the `content_script.js`to not work (for some reason) but restarting Chrome should fix it.
 2. Make sure you are on the official [YouTube](https://youtube.com/) website for the `Auto` buttons to work.
 
 ## Navigation
